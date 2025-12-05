@@ -1,0 +1,73 @@
+.coord{
+    text-align:right;
+     background-color:rgba(233, 247, 247, 0.99);
+}
+
+.coord a{
+    text-decoration: none;
+    color:maroon;
+}
+
+a:hover{
+    color:maroon !important;
+}
+
+
+.btn{
+    background-color:brown !important;
+}
+
+.coord1{
+    text-align:center;
+    color:maroon;
+    
+}
+
+.contact{
+    display:flex;
+    justify-content:space-evenly;
+     flex-wrap: wrap;
+}
+
+.span1{
+    background-color:rgba(243, 218, 204, 1);
+    padding:10px 10px;
+    margin:20px 10px;
+}
+.form{
+    width:400px;
+    height:500px;
+    border:none;
+    border-radius:15px;
+    padding:30px 40px;
+    margin:30px 40px;
+    box-shadow:2px 2px 2px 2px rgba(240, 207, 187, 0.77) ;
+    background-color:rgba(214, 230, 187, 0.63);
+}
+
+.coordonne{
+    margin:50px 30px;
+}
+
+footer{
+    background-color: rgb(80, 34, 34);
+    overflow: hidden;
+    color:white;
+    margin-top: 20px;
+}
+.foot{
+    display:flex;
+    justify-content:space-evenly;
+    margin-top: 20px;
+    padding: 20px 20px;
+     flex-wrap: wrap;
+}
+
+.foot a {
+    text-decoration: none;
+    color:white;
+}
+
+.pfooter{
+    text-align:center
+}

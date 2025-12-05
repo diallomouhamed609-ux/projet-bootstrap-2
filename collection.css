@@ -1,0 +1,79 @@
+.coord{
+    text-align:right;
+     background-color:rgba(233, 247, 247, 0.99);
+}
+
+.coord a{
+    text-decoration: none;
+    color:maroon;
+}
+
+a:hover{
+    color:maroon !important;
+}
+
+
+.btn{
+    background-color:brown !important;
+}
+
+.col{
+    text-align: center;
+}
+
+.com{
+    text-align: center;
+}
+
+.carte{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top:20px ;
+    margin-bottom: 30px;
+}
+
+.carte1{
+    width: 350px;
+    font-size: 15px;
+    text-align: center;
+ 
+}
+
+.prix{
+    color:brown;
+    padding: 20px 15px;
+    padding-top: 20px;
+    font-size:20px;
+    font-weight: bold;
+}
+
+.carte1:hover{
+    transform: translateY(-5px) !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15) !important;
+}
+
+footer{
+    background-color: rgb(80, 34, 34);
+    overflow: hidden;
+    color:white;
+    margin-top: 20px;
+   
+}
+.foot{
+    display:flex;
+    justify-content:space-evenly;
+    margin-top: 20px;
+    padding: 20px 20px;
+     flex-wrap: wrap;
+    
+}
+
+.foot a {
+    text-decoration: none;
+    color:white;
+}
+
+.pfooter{
+    text-align:center
+}
